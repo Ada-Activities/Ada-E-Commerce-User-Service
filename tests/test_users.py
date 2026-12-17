@@ -19,7 +19,7 @@ def test_create_user(client):
     assert body["email"] == "ada@example.com"
     assert body["is_admin"] is False
     assert "id" in body
-
+    assert False
 
 def test_create_user_sets_is_admin(client):
     response = client.post("/users/", json={
